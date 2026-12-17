@@ -1,0 +1,10 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "telegram",
+  "name": "Telegram",
+  "version": "0.1.0",
+  "provides": ["release_source"],
+  "description": "Search the files in Telegram chats and download them, through a telegram-bridge service.",
+  "homepage": "https://github.com/naxhh/shelfmark-providers"
+}
